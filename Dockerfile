@@ -4,7 +4,7 @@ RUN apt-get update && apt-get install -y curl
 
 HEALTHCHECK --interval=5m --timeout=30s CMD curl -kf https://localhost:8000/docs || exit 1
 
-RUN groupadd -r rdf-lpgx && groupadd -g 947 947 && useradd --no-log-init -r -g rdf-lpgx rdf-lpgx && usermod -G947 rdf-lpgx
+RUN groupadd -r template-api && groupadd -g 947 947 && useradd --no-log-init -r -g template-api template-api && usermod -G947 template-api
 
 WORKDIR /app
 
@@ -14,8 +14,8 @@ RUN pip3 install --no-cache-dir -r requirements.txt
 COPY ./src ./src
 COPY ./main.py ./main.py
 
-RUN mkdir -p ./src/logs/rdf-lpgx && chown -R rdf-lpgx:rdf-lpgx /app
+RUN mkdir -p ./src/logs/template-api && chown -R template-api:template-api /app
 
-USER rdf-lpgx
+USER template-api
 
 CMD ["python", "main.py"]

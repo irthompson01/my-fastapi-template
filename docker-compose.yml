@@ -1,6 +1,6 @@
 services:
   web:
-    container_name: rdf-lpgx
+    container_name: {{ app_name }}
     build:
       context: .
       dockerfile: Dockerfile
