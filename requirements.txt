@@ -1,0 +1,12 @@
+fastapi
+numpy
+pandas
+pydantic
+python-dotenv
+requests
+urllib3
+six
+typing
+uvicorn
+rdflib
+jinja2
