@@ -6,7 +6,7 @@ My FastAPI starter template
 Clone the repository:
 
 ```bash
-git clone https://gitlab.llnl.gov/enterprise-knowledge/rdf-lpgx.git
+git clone https://github.com/irthompson01/my-fastapi-template.git
 ```
 
 Create a virtual environment:
